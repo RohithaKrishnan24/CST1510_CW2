@@ -1,0 +1,5 @@
+alice,$2b$12$gdsyzNi4UiH/ox56pnpIlOt4ZTnuCSjm9YLvtIrSJfyWR/bgyTebe
+alice,$2b$12$r/M7qIBSo.NsQVfJrOV42eyiKiHOssc2TS6Orcm.rAP/m1kpMmqYW
+betrice,$2b$12$YEaD2itaR8tHva2Y/2mOYOALLEz95cJVSLav8DuwYkhykscVW3MV2
+alice,$2b$12$Yc8LZecvclUqnOjm8gUeD.smbuAeSevoijZZc9QpFRNdM8Wh6vEym
+betrice,$2b$12$RZOtOGDDYPX8bxVC1QZ6bu8KuaCUHj9i4OBD3Bf9wA13AiyfRbJpi
